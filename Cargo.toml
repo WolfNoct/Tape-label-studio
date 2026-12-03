@@ -1,0 +1,11 @@
+[package]
+name = "tape-label-studio"
+version = "0.1.0"
+edition = "2024"
+description = "Offline Windows printing for LTO and IBM 3592 cartridge labels"
+build = "build.rs"
+
+[profile.release]
+lto = true
+strip = true
+

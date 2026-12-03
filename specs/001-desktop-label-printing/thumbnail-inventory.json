@@ -1,0 +1,1247 @@
+{
+  "source": "http://www.tri-optictogo.com/Configure/SelectLabel",
+  "count": 137,
+  "thumbnail_size_px": [
+    62,
+    295
+  ],
+  "thumbnail_border_px": 1,
+  "bounds_convention": "[x_min, y_min, x_max, y_max], inclusive, origin at the top-left of the source PNG",
+  "rotation_convention": "Negative degrees rotate the glyph counterclockwise in the source PNG",
+  "data_scope": "One public catalog specimen per part. Rasters have no physical resolution. VOLSER fields contain observed samples as strings and preserve leading zeros and spaces.",
+  "entries": [
+    {
+      "part_number": "1700-002ABT",
+      "thumbnail": {"id":344, "url":"http://www.tri-optictogo.com/thumbs/344_large.png", "sha256":"d0fae19c09dddcff261413221e4e40b6e4b8177f34587c5c73c7a12a9e475cbf"},
+      "volser_example": "000000",
+      "media_id": "L2",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L2", "symbol":"*000000L2*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,39,272], "black_bars":50, "matching_scan_lines":39, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[40,51,60,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[43,65,56,73],[43,104,56,112],[43,142,56,150],[43,181,56,189],[43,220,56,228],[43,258,56,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-002LT",
+      "thumbnail": {"id":517, "url":"http://www.tri-optictogo.com/thumbs/517_large.png", "sha256":"d66debfb382aa7d14664309242e4426c72bd21145523d35fc7fb151e29f56c3c"},
+      "volser_example": "000000",
+      "media_id": "L2",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L2", "symbol":"*000000L2*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":"top", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,32,17,146], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,36,16,44],[3,56,16,64],[3,75,16,83],[3,94,16,102],[3,113,16,121],[3,132,16,140]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-002QT",
+      "thumbnail": {"id":516, "url":"http://www.tri-optictogo.com/thumbs/516_large.png", "sha256":"9ffac678182d9813420ece8072f603cd8a353b86f402b9b2af64d3fe7edf039e"},
+      "volser_example": "000000",
+      "media_id": "L2",
+      "check_character": "N",
+      "barcode": {"symbology":"Code 39", "payload":"000000L2N", "symbol":"*000000L2N*", "scan_direction":"bottom-to-top", "bounds_px":[1,24,38,275], "black_bars":55, "matching_scan_lines":38, "free_margin_top_px":23, "free_margin_bottom_px":18, "narrow_element_mean_px":1.53, "wide_element_mean_px":4.121, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[39,73,60,293], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":2, "glyph_bounds_top_to_bottom_px":[[41,86,54,94],[41,123,54,131],[41,160,54,168],[41,197,54,205],[41,234,54,242],[41,271,54,279]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-002SLT",
+      "thumbnail": {"id":644, "url":"http://www.tri-optictogo.com/thumbs/644_large.png", "sha256":"a5179c8b452706192797bfa43c1faeb09b0ce154d3920ababe5a3943d67d249e"},
+      "volser_example": "000000",
+      "media_id": "L2",
+      "check_character": "N",
+      "barcode": {"symbology":"Code 39", "payload":"000000L2N", "symbol":"*000000L2N*", "scan_direction":"bottom-to-top", "bounds_px":[19,25,60,270], "black_bars":55, "matching_scan_lines":42, "free_margin_top_px":24, "free_margin_bottom_px":23, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.121, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,98,17,281], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[2,110,15,118],[2,140,15,148],[2,171,15,179],[2,202,15,210],[2,233,15,241],[2,263,15,271]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-002T",
+      "thumbnail": {"id":300, "url":"http://www.tri-optictogo.com/thumbs/300_large.png", "sha256":"695f6c521599c1d57d102cbb0381c6c7bc08338f61698124a31fc8a05d7ab954"},
+      "volser_example": "000000",
+      "media_id": "L2",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L2", "symbol":"*000000L2*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-003ABT",
+      "thumbnail": {"id":345, "url":"http://www.tri-optictogo.com/thumbs/345_large.png", "sha256":"a6b0607124f37095e6a7659f4a9dadf1aa4fd1891951c139e47e04480d2bc385"},
+      "volser_example": "000000",
+      "media_id": "L3",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L3", "symbol":"*000000L3*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,39,272], "black_bars":50, "matching_scan_lines":39, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[40,51,60,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[43,65,56,73],[43,104,56,112],[43,142,56,150],[43,181,56,189],[43,220,56,228],[43,258,56,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-003LT",
+      "thumbnail": {"id":451, "url":"http://www.tri-optictogo.com/thumbs/451_large.png", "sha256":"cf71d4627ffbdfcc0f3c4e559e84f59622a172c29331612a9bf85d2ea1ba7318"},
+      "volser_example": "000000",
+      "media_id": "L3",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L3", "symbol":"*000000L3*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":"top", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,32,17,146], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,36,16,44],[3,56,16,64],[3,75,16,83],[3,94,16,102],[3,113,16,121],[3,132,16,140]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-003QT",
+      "thumbnail": {"id":346, "url":"http://www.tri-optictogo.com/thumbs/346_large.png", "sha256":"38da76be49342c09c38ed58afa6fd826b973a88cadcdcdf260e3a2afcb59baf6"},
+      "volser_example": "000000",
+      "media_id": "L3",
+      "check_character": "O",
+      "barcode": {"symbology":"Code 39", "payload":"000000L3O", "symbol":"*000000L3O*", "scan_direction":"bottom-to-top", "bounds_px":[1,24,38,275], "black_bars":55, "matching_scan_lines":38, "free_margin_top_px":23, "free_margin_bottom_px":18, "narrow_element_mean_px":1.515, "wide_element_mean_px":4.152, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[39,73,60,293], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":2, "glyph_bounds_top_to_bottom_px":[[41,86,54,94],[41,123,54,131],[41,160,54,168],[41,197,54,205],[41,234,54,242],[41,271,54,279]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-003SLT",
+      "thumbnail": {"id":643, "url":"http://www.tri-optictogo.com/thumbs/643_large.png", "sha256":"f6ed88215bfe031bc59092ab359dea98558e102243d9369ecce14104db0c52e9"},
+      "volser_example": "000000",
+      "media_id": "L3",
+      "check_character": "O",
+      "barcode": {"symbology":"Code 39", "payload":"000000L3O", "symbol":"*000000L3O*", "scan_direction":"bottom-to-top", "bounds_px":[19,25,60,270], "black_bars":55, "matching_scan_lines":42, "free_margin_top_px":24, "free_margin_bottom_px":23, "narrow_element_mean_px":1.424, "wide_element_mean_px":4.152, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,98,17,281], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[2,110,15,118],[2,140,15,148],[2,171,15,179],[2,202,15,210],[2,233,15,241],[2,263,15,271]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-003T",
+      "thumbnail": {"id":301, "url":"http://www.tri-optictogo.com/thumbs/301_large.png", "sha256":"a4a1ece7d8bf46dcdcef3f7b781c7b98a81a2b979827c73ad656b99dc4f6516f"},
+      "volser_example": "000000",
+      "media_id": "L3",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L3", "symbol":"*000000L3*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-004ABT",
+      "thumbnail": {"id":528, "url":"http://www.tri-optictogo.com/thumbs/528_large.png", "sha256":"7b92fc5362469be4bed420ec6b0b53f67638a96a57d6ee9181f7c0a2e5b0722e"},
+      "volser_example": "000000",
+      "media_id": "L4",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L4", "symbol":"*000000L4*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,39,272], "black_bars":50, "matching_scan_lines":39, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[40,51,60,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[43,65,56,73],[43,104,56,112],[43,142,56,150],[43,181,56,189],[43,220,56,228],[43,258,56,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-004QT",
+      "thumbnail": {"id":499, "url":"http://www.tri-optictogo.com/thumbs/499_large.png", "sha256":"4a6cca2b0297163322a5695844dbf99da0e68eb15b2dad03a97bfb3e2b786871"},
+      "volser_example": "000000",
+      "media_id": "L4",
+      "check_character": "P",
+      "barcode": {"symbology":"Code 39", "payload":"000000L4P", "symbol":"*000000L4P*", "scan_direction":"bottom-to-top", "bounds_px":[1,25,38,276], "black_bars":55, "matching_scan_lines":38, "free_margin_top_px":24, "free_margin_bottom_px":17, "narrow_element_mean_px":1.5, "wide_element_mean_px":4.152, "inter_character_gap_mean_px":1.6},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[39,74,60,293], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":2, "glyph_bounds_top_to_bottom_px":[[41,87,54,95],[41,124,54,132],[41,161,54,169],[41,198,54,206],[41,235,54,243],[41,272,54,280]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-004SLT",
+      "thumbnail": {"id":507, "url":"http://www.tri-optictogo.com/thumbs/507_large.png", "sha256":"66f68d0fad59013bef92783defd08cf7727efc86d26024e13b1801688277fe37"},
+      "volser_example": "000000",
+      "media_id": "L4",
+      "check_character": "P",
+      "barcode": {"symbology":"Code 39", "payload":"000000L4P", "symbol":"*000000L4P*", "scan_direction":"bottom-to-top", "bounds_px":[19,25,60,270], "black_bars":55, "matching_scan_lines":42, "free_margin_top_px":24, "free_margin_bottom_px":23, "narrow_element_mean_px":1.424, "wide_element_mean_px":4.152, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,98,17,281], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[2,110,15,118],[2,140,15,148],[2,171,15,179],[2,202,15,210],[2,233,15,241],[2,263,15,271]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-004T",
+      "thumbnail": {"id":396, "url":"http://www.tri-optictogo.com/thumbs/396_large.png", "sha256":"b14dfcd77f296385463147e8bd30328a69f31587322280cbe3c294b797b8bb89"},
+      "volser_example": "000000",
+      "media_id": "L4",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L4", "symbol":"*000000L4*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-005ABT",
+      "thumbnail": {"id":697, "url":"http://www.tri-optictogo.com/thumbs/697_large.png", "sha256":"89bc4a18c23af9f4887b1316b5954c02bf8d3ae00f3d91e1690811c8a465d3bf"},
+      "volser_example": "000000",
+      "media_id": "L5",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L5", "symbol":"*000000L5*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,39,272], "black_bars":50, "matching_scan_lines":39, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[40,51,60,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[43,65,56,73],[43,104,56,112],[43,142,56,150],[43,181,56,189],[43,220,56,228],[43,258,56,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-005LT",
+      "thumbnail": {"id":734, "url":"http://www.tri-optictogo.com/thumbs/734_large.png", "sha256":"83e4a095c3e7bb0ec4d657a24f33de107674cfdd77b60f3457137f9df378baaa"},
+      "volser_example": "000000",
+      "media_id": "L5",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L5", "symbol":"*000000L5*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":"top", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,32,17,146], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,36,16,44],[3,56,16,64],[3,75,16,83],[3,94,16,102],[3,113,16,121],[3,132,16,140]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-005QT",
+      "thumbnail": {"id":698, "url":"http://www.tri-optictogo.com/thumbs/698_large.png", "sha256":"fff5caf25c720ed6b0168d3d5b757da3d411074d795fae7a6a356da101c4ba6c"},
+      "volser_example": "000000",
+      "media_id": "L5",
+      "check_character": "Q",
+      "barcode": {"symbology":"Code 39", "payload":"000000L5Q", "symbol":"*000000L5Q*", "scan_direction":"bottom-to-top", "bounds_px":[1,24,38,275], "black_bars":55, "matching_scan_lines":38, "free_margin_top_px":23, "free_margin_bottom_px":18, "narrow_element_mean_px":1.545, "wide_element_mean_px":4.091, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[39,73,60,293], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":2, "glyph_bounds_top_to_bottom_px":[[41,86,54,94],[41,123,54,131],[41,160,54,168],[41,197,54,205],[41,234,54,242],[41,271,54,279]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-005SLT",
+      "thumbnail": {"id":751, "url":"http://www.tri-optictogo.com/thumbs/751_large.png", "sha256":"273cb3d118833ce1d029a02306bf3c2716732c07a4cc7606ae5db75c345de762"},
+      "volser_example": "000000",
+      "media_id": "L5",
+      "check_character": "Q",
+      "barcode": {"symbology":"Code 39", "payload":"000000L5Q", "symbol":"*000000L5Q*", "scan_direction":"bottom-to-top", "bounds_px":[19,25,60,270], "black_bars":55, "matching_scan_lines":42, "free_margin_top_px":24, "free_margin_bottom_px":23, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.121, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,98,17,281], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[2,110,15,118],[2,140,15,148],[2,171,15,179],[2,202,15,210],[2,233,15,241],[2,263,15,271]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-005T",
+      "thumbnail": {"id":617, "url":"http://www.tri-optictogo.com/thumbs/617_large.png", "sha256":"4de7f527cd7d523b69af40e30b223d476bd11de7a9b5e12ca48bd0d80c2e0003"},
+      "volser_example": "000000",
+      "media_id": "L5",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L5", "symbol":"*000000L5*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-006ABT",
+      "thumbnail": {"id":925, "url":"http://www.tri-optictogo.com/thumbs/925_large.png", "sha256":"f2822b863db4e130cc912da31ad5b9fb7786f2a9e89a9771b4c9ec38328c997e"},
+      "volser_example": "000000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L6", "symbol":"*000000L6*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,39,272], "black_bars":50, "matching_scan_lines":39, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[40,51,60,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[43,65,56,73],[43,104,56,112],[43,142,56,150],[43,181,56,189],[43,220,56,228],[43,258,56,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-006LT",
+      "thumbnail": {"id":874, "url":"http://www.tri-optictogo.com/thumbs/874_large.png", "sha256":"b22f921350fe891633ff6e4ff5663f39c2d66e6545258665f6392aaa2f817e8a"},
+      "volser_example": "000000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L6", "symbol":"*000000L6*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":"top", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,32,17,146], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,36,16,44],[3,56,16,64],[3,75,16,83],[3,94,16,102],[3,113,16,121],[3,132,16,140]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-006QT",
+      "thumbnail": {"id":875, "url":"http://www.tri-optictogo.com/thumbs/875_large.png", "sha256":"d3e3299e7818d6b3608a8bda163c541ccc7accd158b31689af5261901f5aab85"},
+      "volser_example": "000000",
+      "media_id": "L6",
+      "check_character": "R",
+      "barcode": {"symbology":"Code 39", "payload":"000000L6R", "symbol":"*000000L6R*", "scan_direction":"bottom-to-top", "bounds_px":[1,24,38,275], "black_bars":55, "matching_scan_lines":38, "free_margin_top_px":23, "free_margin_bottom_px":18, "narrow_element_mean_px":1.53, "wide_element_mean_px":4.121, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[39,73,60,293], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":2, "glyph_bounds_top_to_bottom_px":[[41,86,54,94],[41,123,54,131],[41,160,54,168],[41,197,54,205],[41,234,54,242],[41,271,54,279]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-006T",
+      "thumbnail": {"id":869, "url":"http://www.tri-optictogo.com/thumbs/869_large.png", "sha256":"1b41b48089a81994adbd2d8f6a192a6d2195677225b1d43f0e0b4d4bdfc7aca1"},
+      "volser_example": "000000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L6", "symbol":"*000000L6*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-007ABT",
+      "thumbnail": {"id":1096, "url":"http://www.tri-optictogo.com/thumbs/1096_large.png", "sha256":"d8869de952e0ad2dc4988e297bdf4cf6ddd5b5f63c398168be12752366d6d86d"},
+      "volser_example": "000000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L7", "symbol":"*000000L7*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,39,272], "black_bars":50, "matching_scan_lines":39, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[40,51,60,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[43,65,56,73],[43,104,56,112],[43,142,56,150],[43,181,56,189],[43,220,56,228],[43,258,56,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-007LT",
+      "thumbnail": {"id":1118, "url":"http://www.tri-optictogo.com/thumbs/1118_large.png", "sha256":"29c0f08103ab8594bf276647b00ffac1a7098e54bde17514eff1c1d44b377401"},
+      "volser_example": "000000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L7", "symbol":"*000000L7*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":"top", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,32,17,146], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,36,16,44],[3,56,16,64],[3,75,16,83],[3,94,16,102],[3,113,16,121],[3,132,16,140]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-007QT",
+      "thumbnail": {"id":1114, "url":"http://www.tri-optictogo.com/thumbs/1114_large.png", "sha256":"3f37c6e1a666b5964f8bb66cb88ce440d5b03b5302d510e8792a8a0c0174001e"},
+      "volser_example": "000000",
+      "media_id": "L7",
+      "check_character": "S",
+      "barcode": {"symbology":"Code 39", "payload":"000000L7S", "symbol":"*000000L7S*", "scan_direction":"bottom-to-top", "bounds_px":[1,25,38,276], "black_bars":55, "matching_scan_lines":38, "free_margin_top_px":24, "free_margin_bottom_px":17, "narrow_element_mean_px":1.515, "wide_element_mean_px":4.121, "inter_character_gap_mean_px":1.6},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[39,74,60,293], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":2, "glyph_bounds_top_to_bottom_px":[[41,87,54,95],[41,124,54,132],[41,161,54,169],[41,198,54,206],[41,235,54,243],[41,272,54,280]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-007SLT",
+      "thumbnail": {"id":1113, "url":"http://www.tri-optictogo.com/thumbs/1113_large.png", "sha256":"7755d914370774ae660e584f13d04faf1e6607fafe538c38fe7290341187cf77"},
+      "volser_example": "000000",
+      "media_id": "L7",
+      "check_character": "S",
+      "barcode": {"symbology":"Code 39", "payload":"000000L7S", "symbol":"*000000L7S*", "scan_direction":"bottom-to-top", "bounds_px":[19,25,60,270], "black_bars":55, "matching_scan_lines":42, "free_margin_top_px":24, "free_margin_bottom_px":23, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.121, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,98,17,281], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[2,110,15,118],[2,140,15,148],[2,171,15,179],[2,202,15,210],[2,233,15,241],[2,263,15,271]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-007T",
+      "thumbnail": {"id":1072, "url":"http://www.tri-optictogo.com/thumbs/1072_large.png", "sha256":"aca257ec37ce7dd04e91fbfc82a72c88808541d46b534d0ecacfd65b2ce8ec53"},
+      "volser_example": "000000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L7", "symbol":"*000000L7*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-008ABT",
+      "thumbnail": {"id":1272, "url":"http://www.tri-optictogo.com/thumbs/1272_large.png", "sha256":"b4ed2d9ede37ee3e5d9b73c49c0ab03b06ada29dc1e1f496e49a57f6be66770a"},
+      "volser_example": "000000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L8", "symbol":"*000000L8*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,39,272], "black_bars":50, "matching_scan_lines":39, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[40,51,60,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[43,65,56,73],[43,104,56,112],[43,142,56,150],[43,181,56,189],[43,220,56,228],[43,258,56,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-008LT",
+      "thumbnail": {"id":1345, "url":"http://www.tri-optictogo.com/thumbs/1345_large.png", "sha256":"79412012ef4669147ac46900b843e6c4978b24e58d59b1771041146aae4cff33"},
+      "volser_example": "000000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L8", "symbol":"*000000L8*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":"top", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,32,17,146], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,36,16,44],[3,56,16,64],[3,75,16,83],[3,94,16,102],[3,113,16,121],[3,132,16,140]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-008QT",
+      "thumbnail": {"id":1273, "url":"http://www.tri-optictogo.com/thumbs/1273_large.png", "sha256":"6a08cd49278b39398be17d0bd43da7e55d04e38ae18c3f0fcf37c9558fe890bb"},
+      "volser_example": "000000",
+      "media_id": "L8",
+      "check_character": "T",
+      "barcode": {"symbology":"Code 39", "payload":"000000L8T", "symbol":"*000000L8T*", "scan_direction":"bottom-to-top", "bounds_px":[1,24,38,275], "black_bars":55, "matching_scan_lines":38, "free_margin_top_px":23, "free_margin_bottom_px":18, "narrow_element_mean_px":1.53, "wide_element_mean_px":4.121, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[39,73,60,293], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":2, "glyph_bounds_top_to_bottom_px":[[41,86,54,94],[41,123,54,131],[41,160,54,168],[41,197,54,205],[41,234,54,242],[41,271,54,279]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-008SLT",
+      "thumbnail": {"id":1274, "url":"http://www.tri-optictogo.com/thumbs/1274_large.png", "sha256":"4e20fc2181bbb6f07a4bfd4fcb6c966f177cc812767e53d38c9a0cdaed40eb99"},
+      "volser_example": "000000",
+      "media_id": "L8",
+      "check_character": "T",
+      "barcode": {"symbology":"Code 39", "payload":"000000L8T", "symbol":"*000000L8T*", "scan_direction":"bottom-to-top", "bounds_px":[19,25,60,270], "black_bars":55, "matching_scan_lines":42, "free_margin_top_px":24, "free_margin_bottom_px":23, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.121, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,98,17,281], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[2,110,15,118],[2,140,15,148],[2,171,15,179],[2,202,15,210],[2,233,15,241],[2,263,15,271]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-008T",
+      "thumbnail": {"id":1220, "url":"http://www.tri-optictogo.com/thumbs/1220_large.png", "sha256":"8fed8992cd8e827fa61de9d9703df026bdcd72564e72103ed0ff2c32d18272c3"},
+      "volser_example": "000000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L8", "symbol":"*000000L8*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-009ABT",
+      "thumbnail": {"id":2585, "url":"http://www.tri-optictogo.com/thumbs/2585_large.png", "sha256":"f290a284180d35e9b8ec17308ed964ac304262040269d0e5ae5d9f42071f8882"},
+      "volser_example": "000000",
+      "media_id": "L9",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L9", "symbol":"*000000L9*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,39,272], "black_bars":50, "matching_scan_lines":39, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[40,51,60,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[43,65,56,73],[43,104,56,112],[43,142,56,150],[43,181,56,189],[43,220,56,228],[43,258,56,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-009LT",
+      "thumbnail": {"id":2583, "url":"http://www.tri-optictogo.com/thumbs/2583_large.png", "sha256":"bbcf510a2377834965aef28465ce3e6f05eec962e1416f5e4fadcc84a6f99733"},
+      "volser_example": "000000",
+      "media_id": "L9",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L9", "symbol":"*000000L9*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":"top", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,32,17,146], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,36,16,44],[3,56,16,64],[3,75,16,83],[3,94,16,102],[3,113,16,121],[3,132,16,140]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-009SLT",
+      "thumbnail": {"id":2582, "url":"http://www.tri-optictogo.com/thumbs/2582_large.png", "sha256":"f99448f5eb41215bc17389219bd11238a4c903d2f1144b900bb7e8503b48e4a2"},
+      "volser_example": "000000",
+      "media_id": "L9",
+      "check_character": "U",
+      "barcode": {"symbology":"Code 39", "payload":"000000L9U", "symbol":"*000000L9U*", "scan_direction":"bottom-to-top", "bounds_px":[19,25,60,270], "black_bars":55, "matching_scan_lines":42, "free_margin_top_px":24, "free_margin_bottom_px":23, "narrow_element_mean_px":1.424, "wide_element_mean_px":4.152, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,98,17,281], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[2,110,15,118],[2,140,15,148],[2,171,15,179],[2,202,15,210],[2,233,15,241],[2,263,15,271]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-009T",
+      "thumbnail": {"id":2528, "url":"http://www.tri-optictogo.com/thumbs/2528_large.png", "sha256":"585ee5e00e8a37d982178c506772af090e94f446eaf7d7c44e2fdf6adb890cc1"},
+      "volser_example": "000000",
+      "media_id": "L9",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L9", "symbol":"*000000L9*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-00AABT",
+      "thumbnail": {"id":2750, "url":"http://www.tri-optictogo.com/thumbs/2750_large.png", "sha256":"caeb2445f0f614cb9ad84bf852d33bcfccb5c47d5a2459652121360b12d55ac3"},
+      "volser_example": "000000",
+      "media_id": "LA",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LA", "symbol":"*000000LA*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,39,272], "black_bars":50, "matching_scan_lines":39, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.65, "wide_element_mean_px":4.5, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[40,51,60,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[43,65,56,73],[43,104,56,112],[43,142,56,150],[43,181,56,189],[43,220,56,228],[43,258,56,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-00AQT",
+      "thumbnail": {"id":2782, "url":"http://www.tri-optictogo.com/thumbs/2782_large.png", "sha256":"6c7c496ed0e43167a4c498523eeef86e4ebe130e6953c4f3a1872263b348879f"},
+      "volser_example": "000000",
+      "media_id": "LA",
+      "check_character": "V",
+      "barcode": {"symbology":"Code 39", "payload":"000000LAV", "symbol":"*000000LAV*", "scan_direction":"bottom-to-top", "bounds_px":[1,25,38,276], "black_bars":55, "matching_scan_lines":38, "free_margin_top_px":24, "free_margin_bottom_px":17, "narrow_element_mean_px":1.348, "wide_element_mean_px":4.576, "inter_character_gap_mean_px":1.2},
+      "printed_text": {"side":"right", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[39,74,60,293], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":2, "glyph_bounds_top_to_bottom_px":[[41,87,54,95],[41,124,54,132],[41,161,54,169],[41,198,54,206],[41,235,54,243],[41,272,54,280]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-00ASLT",
+      "thumbnail": {"id":2752, "url":"http://www.tri-optictogo.com/thumbs/2752_large.png", "sha256":"4ba2bbdae753dd6c3e2510516ebe5a936234c5504fd65695d10eac1ef759e10e"},
+      "volser_example": "000000",
+      "media_id": "LA",
+      "check_character": "V",
+      "barcode": {"symbology":"Code 39", "payload":"000000LAV", "symbol":"*000000LAV*", "scan_direction":"bottom-to-top", "bounds_px":[19,25,60,270], "black_bars":55, "matching_scan_lines":42, "free_margin_top_px":24, "free_margin_bottom_px":23, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.121, "inter_character_gap_mean_px":1.5},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,98,17,281], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[2,110,15,118],[2,140,15,148],[2,171,15,179],[2,202,15,210],[2,233,15,241],[2,263,15,271]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-00AT",
+      "thumbnail": {"id":2751, "url":"http://www.tri-optictogo.com/thumbs/2751_large.png", "sha256":"a4068f87ffa8827b9f9c2313a0056ed596e6a5daa15eab8a693067fee0f6d66b"},
+      "volser_example": "000000",
+      "media_id": "LA",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LA", "symbol":"*000000LA*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.65, "wide_element_mean_px":4.5, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V2T",
+      "thumbnail": {"id":302, "url":"http://www.tri-optictogo.com/thumbs/302_large.png", "sha256":"a1702a3db654769163c45de7d054f783ed808e84a1d2358c36f076656a0a4b34"},
+      "volser_example": "000000",
+      "media_id": "L2",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L2", "symbol":"*000000L2*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V3T",
+      "thumbnail": {"id":369, "url":"http://www.tri-optictogo.com/thumbs/369_large.png", "sha256":"f31b33b2b368cf7d42e60b2539923c175795e5d01549f4e81c21366bce8aef2d"},
+      "volser_example": "000000",
+      "media_id": "L3",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L3", "symbol":"*000000L3*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V4T",
+      "thumbnail": {"id":397, "url":"http://www.tri-optictogo.com/thumbs/397_large.png", "sha256":"d9bf555089468f7bb5eea051133decfe11d1935a51ae6855e55ebdbca358cb5d"},
+      "volser_example": "000000",
+      "media_id": "L4",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L4", "symbol":"*000000L4*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V5T",
+      "thumbnail": {"id":699, "url":"http://www.tri-optictogo.com/thumbs/699_large.png", "sha256":"fc369693c0f13d7cc1b01c8bc7e0d50575a87d564001a3c4fab0b5e73330924a"},
+      "volser_example": "000000",
+      "media_id": "L5",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L5", "symbol":"*000000L5*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V6ABT",
+      "thumbnail": {"id":876, "url":"http://www.tri-optictogo.com/thumbs/876_large.png", "sha256":"3f6b8747a78290436fd89e49ff44b63b8e9a8570a2ca5091251056c074da873e"},
+      "volser_example": "000000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L6", "symbol":"*000000L6*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,43,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[45,13,60,242], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":6, "glyph_bounds_top_to_bottom_px":[[50,25,58,38],[50,64,58,77],[50,102,58,115],[50,141,58,154],[50,179,58,192],[50,218,58,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V6T",
+      "thumbnail": {"id":870, "url":"http://www.tri-optictogo.com/thumbs/870_large.png", "sha256":"8d3db8ada8b5b6fca4429d8c1075657508e31ff088bd954877b77d60cd536e3f"},
+      "volser_example": "000000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L6", "symbol":"*000000L6*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V7ABT",
+      "thumbnail": {"id":1099, "url":"http://www.tri-optictogo.com/thumbs/1099_large.png", "sha256":"a880ee740c4829208cdf16b96669654812c21726a282a3beadd507742daa9385"},
+      "volser_example": "000000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L7", "symbol":"*000000L7*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,43,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[45,13,60,242], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":6, "glyph_bounds_top_to_bottom_px":[[50,25,58,38],[50,64,58,77],[50,102,58,115],[50,141,58,154],[50,179,58,192],[50,218,58,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V7T",
+      "thumbnail": {"id":1098, "url":"http://www.tri-optictogo.com/thumbs/1098_large.png", "sha256":"bde6e9fe650f09a648abb409350bb9c59b9adbe744e5b85d6bca09315f9bf318"},
+      "volser_example": "000000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L7", "symbol":"*000000L7*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V8ABT",
+      "thumbnail": {"id":1271, "url":"http://www.tri-optictogo.com/thumbs/1271_large.png", "sha256":"f9e002a1863eb77bdce023aac8563eaa0bec73e1484c21dd3e3f9e17593d744d"},
+      "volser_example": "000000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L8", "symbol":"*000000L8*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,43,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[45,13,60,242], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":6, "glyph_bounds_top_to_bottom_px":[[50,25,58,38],[50,64,58,77],[50,102,58,115],[50,141,58,154],[50,179,58,192],[50,218,58,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V8T",
+      "thumbnail": {"id":1221, "url":"http://www.tri-optictogo.com/thumbs/1221_large.png", "sha256":"191d33adbe126ac4f6a295459e80ad4ace05d3b79024e7a857f54b351954c3bc"},
+      "volser_example": "000000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L8", "symbol":"*000000L8*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V9LT",
+      "thumbnail": {"id":2584, "url":"http://www.tri-optictogo.com/thumbs/2584_large.png", "sha256":"65d37c7afbc80f3ccd13b9634b02b3de7e037dba194e78296e240bcff9c7fb13"},
+      "volser_example": "000000",
+      "media_id": "L9",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L9", "symbol":"*000000L9*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":"bottom", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,147,17,261], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,149,13,164],[5,168,13,183],[5,187,13,202],[5,206,13,221],[5,225,13,240],[5,245,13,260]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0V9T",
+      "thumbnail": {"id":2529, "url":"http://www.tri-optictogo.com/thumbs/2529_large.png", "sha256":"0603bcf943e7967612ea0a2a8996d7a92170fb5d2b153c57ab4e758f537f0871"},
+      "volser_example": "000000",
+      "media_id": "L9",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000L9", "symbol":"*000000L9*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0VABT",
+      "thumbnail": {"id":505, "url":"http://www.tri-optictogo.com/thumbs/505_large.png", "sha256":"683781e6b12ddd07c5a7e3b9b5e3c3fec3cc5f53993816e01e521b69879570aa"},
+      "volser_example": "000000",
+      "media_id": "LA",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LA", "symbol":"*000000LA*", "scan_direction":"top-to-bottom", "bounds_px":[1,23,43,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.65, "wide_element_mean_px":4.5, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"right", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[45,13,60,242], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":6, "glyph_bounds_top_to_bottom_px":[[50,25,58,38],[50,64,58,77],[50,102,58,115],[50,141,58,154],[50,179,58,192],[50,218,58,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-0VAT",
+      "thumbnail": {"id":2753, "url":"http://www.tri-optictogo.com/thumbs/2753_large.png", "sha256":"4259543171590b40a2955c8ba097a3c31a9352994b0d9505a76a7efe4019aa4b"},
+      "volser_example": "000000",
+      "media_id": "LA",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LA", "symbol":"*000000LA*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.65, "wide_element_mean_px":4.5, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-3LTT",
+      "thumbnail": {"id":368, "url":"http://www.tri-optictogo.com/thumbs/368_large.png", "sha256":"5824b282c51c55b5a12dc152c6cac54f86634443c804dbdd7e6eae10202f61c2"},
+      "volser_example": "000000",
+      "media_id": "LT",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LT", "symbol":"*000000LT*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.6, "wide_element_mean_px":4.6, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-4LUSLT",
+      "thumbnail": {"id":664, "url":"http://www.tri-optictogo.com/thumbs/664_large.png", "sha256":"cae6996411813dc8ea4fcc2558398e4e02002dc05eb331faf0c517fc03fc2b00"},
+      "volser_example": "000000",
+      "media_id": "LU",
+      "check_character": "8",
+      "barcode": {"symbology":"Code 39", "payload":"000000LU8", "symbol":"*000000LU8*", "scan_direction":"bottom-to-top", "bounds_px":[19,24,60,269], "black_bars":55, "matching_scan_lines":42, "free_margin_top_px":23, "free_margin_bottom_px":24, "narrow_element_mean_px":1.409, "wide_element_mean_px":4.212, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,98,17,281], "color_fill_to_bar_gap_px":1, "nearest_glyph_to_bar_gap_px":3, "glyph_bounds_top_to_bottom_px":[[2,110,15,118],[2,140,15,148],[2,171,15,179],[2,202,15,210],[2,233,15,241],[2,263,15,271]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-5LVT",
+      "thumbnail": {"id":618, "url":"http://www.tri-optictogo.com/thumbs/618_large.png", "sha256":"3fb16cf069ff1dd20d717fc871bb569998d6cd8d2ebc8421c41a94538661c0f1"},
+      "volser_example": "000000",
+      "media_id": "LV",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LV", "symbol":"*000000LV*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-6LWT",
+      "thumbnail": {"id":872, "url":"http://www.tri-optictogo.com/thumbs/872_large.png", "sha256":"e979c50e0f1896c86d7b8bd1ade9a476de3ce10559ae8c5c760199a81cfc1bbd"},
+      "volser_example": "000000",
+      "media_id": "LW",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LW", "symbol":"*000000LW*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-7LXT",
+      "thumbnail": {"id":1071, "url":"http://www.tri-optictogo.com/thumbs/1071_large.png", "sha256":"3dc75f90a3330135911bccca6d70b8ca3bffa165d704376d928ceef4020d068c"},
+      "volser_example": "000000",
+      "media_id": "LX",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LX", "symbol":"*000000LX*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-8LYT",
+      "thumbnail": {"id":1222, "url":"http://www.tri-optictogo.com/thumbs/1222_large.png", "sha256":"8881276545aa8f2e46670718fcc6a4727163ff9cfaa803d95154c977555f89de"},
+      "volser_example": "000000",
+      "media_id": "LY",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LY", "symbol":"*000000LY*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-9LZT",
+      "thumbnail": {"id":2533, "url":"http://www.tri-optictogo.com/thumbs/2533_large.png", "sha256":"d458bb4ec00320fc15ce29851a7c20c077256f5f0f650e307fe9b24dce0792bf"},
+      "volser_example": "000000",
+      "media_id": "LZ",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LZ", "symbol":"*000000LZ*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-ALHT",
+      "thumbnail": {"id":2756, "url":"http://www.tri-optictogo.com/thumbs/2756_large.png", "sha256":"d420f74af596d898b334ac7350ef54941c0b7da38447aaa056c55a6c9986e802"},
+      "volser_example": "000000",
+      "media_id": "LH",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LH", "symbol":"*000000LH*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-APAT",
+      "thumbnail": {"id":2754, "url":"http://www.tri-optictogo.com/thumbs/2754_large.png", "sha256":"6f01b3cf270fb3803a2d432fbdd354f343b6a039a34c6b5c317492c18501f44b"},
+      "volser_example": "000000",
+      "media_id": "PA",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000PA", "symbol":"*000000PA*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.667, "wide_element_mean_px":4.467, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CN2T",
+      "thumbnail": {"id":352, "url":"http://www.tri-optictogo.com/thumbs/352_large.png", "sha256":"a4968441b5b3de2acd459504fcdcbaeef549afb2dc31ea21783ac6832d945502"},
+      "volser_example": "CLN000",
+      "media_id": "L2",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000L2", "symbol":"*CLN000L2*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.6, "wide_element_mean_px":4.6, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[4,181,16,191],[4,220,16,229],[3,258,16,268]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CN3T",
+      "thumbnail": {"id":593, "url":"http://www.tri-optictogo.com/thumbs/593_large.png", "sha256":"4bb7465ede2f074fda938e5465d542c145c0a141d1a7cc1de5e65acdf320d0ac"},
+      "volser_example": "CLN000",
+      "media_id": "L3",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000L3", "symbol":"*CLN000L3*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.6, "wide_element_mean_px":4.6, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[4,181,16,191],[4,220,16,229],[3,258,16,268]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CN4T",
+      "thumbnail": {"id":564, "url":"http://www.tri-optictogo.com/thumbs/564_large.png", "sha256":"cfee6c677c86fcc1575f5f9ae63091e817b47d2a413d803476720d395d2a0d21"},
+      "volser_example": "CLN000",
+      "media_id": "L4",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000L4", "symbol":"*CLN000L4*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[4,181,16,191],[4,220,16,229],[3,258,16,268]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CN5T",
+      "thumbnail": {"id":897, "url":"http://www.tri-optictogo.com/thumbs/897_large.png", "sha256":"fb2d70c91e5524d6361075b2f7bb94e9fd79535f1d36e4ef978fcbd16e874b32"},
+      "volser_example": "CLN000",
+      "media_id": "L5",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000L5", "symbol":"*CLN000L5*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[4,181,16,191],[4,220,16,229],[3,258,16,268]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CN6T",
+      "thumbnail": {"id":900, "url":"http://www.tri-optictogo.com/thumbs/900_large.png", "sha256":"4c3ed5c2c117f7bbedbfd5d758501681c2c1fb7d7cd346070b1009bc67e2f4c4"},
+      "volser_example": "CLN000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000L6", "symbol":"*CLN000L6*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[4,181,16,191],[4,220,16,229],[3,258,16,268]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CN7T",
+      "thumbnail": {"id":1218, "url":"http://www.tri-optictogo.com/thumbs/1218_large.png", "sha256":"063101a0439abc92254cc20ffa41681135d3af86ae758365f920a753e1c6647d"},
+      "volser_example": "CLN000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000L7", "symbol":"*CLN000L7*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[4,181,16,191],[4,220,16,229],[3,258,16,268]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CN8T",
+      "thumbnail": {"id":1339, "url":"http://www.tri-optictogo.com/thumbs/1339_large.png", "sha256":"5fc9b3ef025787678db010d50022d63cdb3d8f3c142d22f04ef33acad0841795"},
+      "volser_example": "CLN000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000L8", "symbol":"*CLN000L8*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[4,181,16,191],[4,220,16,229],[3,258,16,268]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CNT",
+      "thumbnail": {"id":351, "url":"http://www.tri-optictogo.com/thumbs/351_large.png", "sha256":"600a84f9413058ba4f89b74012c5505dc8d21074bf76b4ac47a3b55d20981325"},
+      "volser_example": "CLN000",
+      "media_id": "L1",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000L1", "symbol":"*CLN000L1*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.6, "wide_element_mean_px":4.6, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[4,181,16,191],[4,220,16,229],[3,258,16,268]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CNVT",
+      "thumbnail": {"id":592, "url":"http://www.tri-optictogo.com/thumbs/592_large.png", "sha256":"1c1880dcf6f7dee47b912ef25212c115ebdd231e9ef986d5a03d4064a6d5821a"},
+      "volser_example": "CLN000",
+      "media_id": "L1",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000L1", "symbol":"*CLN000L1*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.6, "wide_element_mean_px":4.6, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[3,25,13,38],[4,65,13,77],[3,103,12,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CUHT",
+      "thumbnail": {"id":500, "url":"http://www.tri-optictogo.com/thumbs/500_large.png", "sha256":"3136fcd76e4c21afcad61a5eb607e9ca7b45cfe4dc09fd23747795d7780bc661"},
+      "volser_example": "CL0000",
+      "media_id": "CU",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CL0000CU", "symbol":"*CL0000CU*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.567, "wide_element_mean_px":4.667, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[4,220,16,229],[3,258,16,268]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CUT",
+      "thumbnail": {"id":825, "url":"http://www.tri-optictogo.com/thumbs/825_large.png", "sha256":"990583192b753db81a7216f1184edfaffb6e07ad85837c21bea1e24dd2d62f49"},
+      "volser_example": "CL0000",
+      "media_id": "CU",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CL0000CU", "symbol":"*CL0000CU*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.567, "wide_element_mean_px":4.667, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[3,25,13,38],[4,65,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-CUVT",
+      "thumbnail": {"id":565, "url":"http://www.tri-optictogo.com/thumbs/565_large.png", "sha256":"f928dcd826e5b2d5f3271d054c35bf08579faa7ff0018934ee3126e3f467a0e4"},
+      "volser_example": "CLN000",
+      "media_id": "CU",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"CLN000CU", "symbol":"*CLN000CU*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FFFFFF", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[3,25,13,38],[4,65,13,77],[3,103,12,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-DG6T",
+      "thumbnail": {"id":884, "url":"http://www.tri-optictogo.com/thumbs/884_large.png", "sha256":"0fe66edcf14a6138db6fa8e4c27e61a1f646e04fcfb75f84084e317d593cc065"},
+      "volser_example": "DG 000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"DG 000L6", "symbol":"*DG 000L6*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#000000", "foreground_rgb":"#FFFFFF", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,65,16,73],[2,104,16,112],[2,142,16,150],[2,219,16,231],[2,257,16,265]], "media_id_position":"top", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-DG7T",
+      "thumbnail": {"id":1149, "url":"http://www.tri-optictogo.com/thumbs/1149_large.png", "sha256":"121111a0fc1de4335059a6fdcd328581b57fdc04669da638217950af597d6ac9"},
+      "volser_example": "DG 000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"DG 000L7", "symbol":"*DG 000L7*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#000000", "foreground_rgb":"#FFFFFF", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,65,16,73],[2,104,16,112],[2,142,16,150],[2,219,16,231],[2,257,16,265]], "media_id_position":"top", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-DG8T",
+      "thumbnail": {"id":1276, "url":"http://www.tri-optictogo.com/thumbs/1276_large.png", "sha256":"b362d5957c7f7033262b0337c9cc5cb9f501a9334e7381ec5ee31c945d993537"},
+      "volser_example": "DG 000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"DG 000L8", "symbol":"*DG 000L8*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#000000", "foreground_rgb":"#FFFFFF", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,65,16,73],[2,104,16,112],[2,142,16,150],[2,219,16,231],[2,257,16,265]], "media_id_position":"top", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-DG9T",
+      "thumbnail": {"id":2769, "url":"http://www.tri-optictogo.com/thumbs/2769_large.png", "sha256":"929848b27d939302c849d7f17b684ab4667745a5b74b44abe1f02ef317af22db"},
+      "volser_example": "DG 000",
+      "media_id": "L9",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"DG 000L9", "symbol":"*DG 000L9*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#000000", "foreground_rgb":"#FFFFFF", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,65,16,73],[2,104,16,112],[2,142,16,150],[2,219,16,231],[2,257,16,265]], "media_id_position":"top", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-DGV6T",
+      "thumbnail": {"id":883, "url":"http://www.tri-optictogo.com/thumbs/883_large.png", "sha256":"1ae56d76681ea83cc6959ece82d634e1833f72330e2e38ac1df320788e4ba133"},
+      "volser_example": "DG 000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"DG 000L6", "symbol":"*DG 000L6*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#000000", "foreground_rgb":"#FFFFFF", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[3,25,13,38],[2,63,13,77],[5,140,13,154],[5,178,13,192],[5,217,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-DGV7T",
+      "thumbnail": {"id":1150, "url":"http://www.tri-optictogo.com/thumbs/1150_large.png", "sha256":"434894159553e07a1b98ae051c4f59a0504628a2fd51f4b96bccb83a9f594d47"},
+      "volser_example": "DG 000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"DG 000L7", "symbol":"*DG 000L7*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#000000", "foreground_rgb":"#FFFFFF", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[3,25,13,38],[2,63,13,77],[5,140,13,154],[5,178,13,192],[5,217,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-DGV8T",
+      "thumbnail": {"id":1275, "url":"http://www.tri-optictogo.com/thumbs/1275_large.png", "sha256":"a91578dc75adbd998ceee3fd1fc06b2baaf69efa957f4877c8086f6ddf196fba"},
+      "volser_example": "DG 000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"DG 000L8", "symbol":"*DG 000L8*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.583, "wide_element_mean_px":4.633, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#000000", "foreground_rgb":"#FFFFFF", "solid_color_fill_bounds_px":null, "color_fill_to_bar_gap_px":null, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[3,25,13,38],[2,63,13,77],[5,140,13,154],[5,178,13,192],[5,217,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-L8LYT",
+      "thumbnail": {"id":1377, "url":"http://www.tri-optictogo.com/thumbs/1377_large.png", "sha256":"3219dbb3c3781f1a2830b7d8abdac2b7627a4d50d2a5e01401f0bcdb31f7cf92"},
+      "volser_example": "000000",
+      "media_id": "LY",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LY", "symbol":"*000000LY*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":"top", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,32,17,146], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,36,16,44],[3,56,16,64],[3,75,16,83],[3,94,16,102],[3,113,16,121],[3,132,16,140]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-LAT",
+      "thumbnail": {"id":2702, "url":"http://www.tri-optictogo.com/thumbs/2702_large.png", "sha256":"a4068f87ffa8827b9f9c2313a0056ed596e6a5daa15eab8a693067fee0f6d66b"},
+      "volser_example": "000000",
+      "media_id": "LA",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LA", "symbol":"*000000LA*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.65, "wide_element_mean_px":4.5, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,65,16,73],[3,104,16,112],[3,142,16,150],[3,181,16,189],[3,220,16,228],[3,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-M8LT",
+      "thumbnail": {"id":1381, "url":"http://www.tri-optictogo.com/thumbs/1381_large.png", "sha256":"d0b9612efafbdc2966d9a3e14806bddc2afd9d5dc4061f6566d8ed675a997a8c"},
+      "volser_example": "000000",
+      "media_id": "M8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000M8", "symbol":"*000000M8*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":"top", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,32,17,146], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,36,16,44],[2,56,16,64],[2,75,16,83],[2,94,16,102],[2,113,16,121],[2,132,16,140]], "media_id_position":"top", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-M8T",
+      "thumbnail": {"id":1254, "url":"http://www.tri-optictogo.com/thumbs/1254_large.png", "sha256":"8d8cc51f031902e363fdc9f6b2e9103fa7fccc4b23c885cae0376b6122760269"},
+      "volser_example": "000000",
+      "media_id": "M8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000M8", "symbol":"*000000M8*", "scan_direction":"top-to-bottom", "bounds_px":[18,24,60,274], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":23, "free_margin_bottom_px":19, "narrow_element_mean_px":1.683, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.444},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,51,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,65,16,73],[2,104,16,112],[2,142,16,150],[2,181,16,189],[2,220,16,228],[2,258,16,266]], "media_id_position":"top", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-M8VLT",
+      "thumbnail": {"id":1382, "url":"http://www.tri-optictogo.com/thumbs/1382_large.png", "sha256":"898509c7dd7b3bd572cf82c9b28d8ca21b656435aaf08fff8f49f3c3a29bfa89"},
+      "volser_example": "000000",
+      "media_id": "M8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000M8", "symbol":"*000000M8*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":"bottom", "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,147,17,261], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,149,13,164],[5,168,13,183],[5,187,13,202],[5,206,13,221],[5,225,13,240],[5,245,13,260]], "media_id_position":"bottom", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-M8VT",
+      "thumbnail": {"id":1297, "url":"http://www.tri-optictogo.com/thumbs/1297_large.png", "sha256":"c8699bea427ee04af581c77e0d3f2484bb2b0553f75fc985773cb23f74edc456"},
+      "volser_example": "000000",
+      "media_id": "M8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000M8", "symbol":"*000000M8*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[4,25,13,38],[4,64,13,77],[4,102,13,115],[4,141,13,154],[4,179,13,192],[4,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1700-V6LWT",
+      "thumbnail": {"id":871, "url":"http://www.tri-optictogo.com/thumbs/871_large.png", "sha256":"de5962c24d1c35487448947ebe44bfc04b4a82c1fb226a94dc276518154b372c"},
+      "volser_example": "000000",
+      "media_id": "LW",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LW", "symbol":"*000000LW*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-V7LXT",
+      "thumbnail": {"id":1100, "url":"http://www.tri-optictogo.com/thumbs/1100_large.png", "sha256":"5f361b620b61d27f51601364c40dbe4c954760a0f0018d1148dad253b60feeaf"},
+      "volser_example": "000000",
+      "media_id": "LX",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LX", "symbol":"*000000LX*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-V8LYT",
+      "thumbnail": {"id":1270, "url":"http://www.tri-optictogo.com/thumbs/1270_large.png", "sha256":"9b4da7a64df5bd12021101bba51f3ba12b2ff98819d0129b64985ed7a86abe5e"},
+      "volser_example": "000000",
+      "media_id": "LY",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LY", "symbol":"*000000LY*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-V9LZT",
+      "thumbnail": {"id":2767, "url":"http://www.tri-optictogo.com/thumbs/2767_large.png", "sha256":"ac3f3d84ee06d27cac701d8d32afc2d8e5ed1aaa305fd2386d2048819bd66db9"},
+      "volser_example": "000000",
+      "media_id": "LZ",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LZ", "symbol":"*000000LZ*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.617, "wide_element_mean_px":4.567, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1700-VALHT",
+      "thumbnail": {"id":2766, "url":"http://www.tri-optictogo.com/thumbs/2766_large.png", "sha256":"0d88eea00ca9a8e92f9a238cea61d5b26deddc28eac255a85ddca05c8da833f3"},
+      "volser_example": "000000",
+      "media_id": "LH",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"000000LH", "symbol":"*000000LH*", "scan_direction":"top-to-bottom", "bounds_px":[18,23,60,272], "black_bars":50, "matching_scan_lines":43, "free_margin_top_px":22, "free_margin_bottom_px":21, "narrow_element_mean_px":1.633, "wide_element_mean_px":4.533, "inter_character_gap_mean_px":1.778},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,242], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,25,13,38],[5,64,13,77],[5,102,13,115],[5,141,13,154],[5,179,13,192],[5,218,13,231]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-000T",
+      "thumbnail": {"id":1004, "url":"http://www.tri-optictogo.com/thumbs/1004_large.png", "sha256":"c14c22c58572cd3e0779d9dc3f2281153ba9595fb84a12e697ede7ffb128f025"},
+      "volser_example": "0000000",
+      "media_id": "L1",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L1", "symbol":"*0000000L1*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,57,16,67],[3,91,16,101],[3,125,16,135],[3,158,16,168],[3,192,16,202],[3,225,16,235],[3,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-002T",
+      "thumbnail": {"id":958, "url":"http://www.tri-optictogo.com/thumbs/958_large.png", "sha256":"f3e205c9e0c35aa2231e2d11a59b0253461285b811353dee9cf360dd1614912b"},
+      "volser_example": "0000000",
+      "media_id": "L2",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L2", "symbol":"*0000000L2*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,57,16,67],[2,91,16,101],[2,125,16,135],[2,158,16,168],[2,192,16,202],[2,225,16,235],[2,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-003T",
+      "thumbnail": {"id":957, "url":"http://www.tri-optictogo.com/thumbs/957_large.png", "sha256":"a81ced9bc4ae8175fa2902986da08afc96487fd38e40f320b5052e808097bb12"},
+      "volser_example": "0000000",
+      "media_id": "L3",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L3", "symbol":"*0000000L3*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.424, "wide_element_mean_px":4.091, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,57,16,67],[2,91,16,101],[2,125,16,135],[2,158,16,168],[2,192,16,202],[2,225,16,235],[2,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-004T",
+      "thumbnail": {"id":956, "url":"http://www.tri-optictogo.com/thumbs/956_large.png", "sha256":"af29fe0d273f45a3f2ee4b21bac49784e03b5aa358fcc6d16a0e07d485585399"},
+      "volser_example": "0000000",
+      "media_id": "L4",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L4", "symbol":"*0000000L4*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,57,16,67],[2,91,16,101],[2,125,16,135],[2,158,16,168],[2,192,16,202],[2,225,16,235],[2,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-005T",
+      "thumbnail": {"id":955, "url":"http://www.tri-optictogo.com/thumbs/955_large.png", "sha256":"00cf55c59678c2517d142d931155f22a5bd9ee615b6ec58cc529ace85e74368f"},
+      "volser_example": "0000000",
+      "media_id": "L5",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L5", "symbol":"*0000000L5*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,57,16,67],[3,91,16,101],[3,125,16,135],[3,158,16,168],[3,192,16,202],[3,225,16,235],[3,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-006T",
+      "thumbnail": {"id":922, "url":"http://www.tri-optictogo.com/thumbs/922_large.png", "sha256":"6704fd34881c61ab394071bbd9a85f8f7aea7814962ecfeae2e6e9efa8f06259"},
+      "volser_example": "0000000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L6", "symbol":"*0000000L6*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,57,16,67],[2,91,16,101],[2,125,16,135],[2,158,16,168],[2,192,16,202],[2,225,16,235],[2,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-007T",
+      "thumbnail": {"id":1129, "url":"http://www.tri-optictogo.com/thumbs/1129_large.png", "sha256":"b1c80c1216ef0b615a03d9f1e8c6ebf7f9c250b589de0666116d4ecdf2c9ec78"},
+      "volser_example": "0000000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L7", "symbol":"*0000000L7*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,57,16,67],[3,91,16,101],[3,125,16,135],[3,158,16,168],[3,192,16,202],[3,225,16,235],[3,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-008T",
+      "thumbnail": {"id":1323, "url":"http://www.tri-optictogo.com/thumbs/1323_large.png", "sha256":"c53ed40b02e99e89f9f6ee7f34bb306a7953c43426865ea7910bf68f0fe88510"},
+      "volser_example": "0000000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L8", "symbol":"*0000000L8*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,57,16,67],[3,91,16,101],[3,125,16,135],[3,158,16,168],[3,192,16,202],[3,225,16,235],[3,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-009T",
+      "thumbnail": {"id":2574, "url":"http://www.tri-optictogo.com/thumbs/2574_large.png", "sha256":"eeff47923652b082b78e443102bc2d00cb8162909cda627d2684a957f59dbed8"},
+      "volser_example": "0000000",
+      "media_id": "L9",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L9", "symbol":"*0000000L9*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#DD3333", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,57,16,67],[3,91,16,101],[3,125,16,135],[3,158,16,168],[3,192,16,202],[3,225,16,235],[3,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-0V2T",
+      "thumbnail": {"id":962, "url":"http://www.tri-optictogo.com/thumbs/962_large.png", "sha256":"97c3584283da7debcb6b03b82e56d02b99f81701dd8205effc9416712d7581cf"},
+      "volser_example": "0000000",
+      "media_id": "L2",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L2", "symbol":"*0000000L2*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,247], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":5, "glyph_bounds_top_to_bottom_px":[[5,22,12,36],[5,55,12,69],[5,89,12,103],[5,123,12,137],[5,156,12,170],[5,190,12,204],[5,223,12,237]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-0V3T",
+      "thumbnail": {"id":961, "url":"http://www.tri-optictogo.com/thumbs/961_large.png", "sha256":"afa0a8ef7115a90dd6a98d65e1e45719d25f3bb5b373a0d81d99cdcafa693760"},
+      "volser_example": "0000000",
+      "media_id": "L3",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L3", "symbol":"*0000000L3*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.424, "wide_element_mean_px":4.091, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,247], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":5, "glyph_bounds_top_to_bottom_px":[[5,22,12,36],[5,55,12,69],[5,89,12,103],[5,123,12,137],[5,156,12,170],[5,190,12,204],[5,223,12,237]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-0V4T",
+      "thumbnail": {"id":960, "url":"http://www.tri-optictogo.com/thumbs/960_large.png", "sha256":"0bc946f86ee1a5c0002092fa532ff889ffc691876a6f1062637487e00d41aa70"},
+      "volser_example": "0000000",
+      "media_id": "L4",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L4", "symbol":"*0000000L4*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,247], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,22,13,37],[5,55,13,70],[5,89,13,104],[5,123,13,138],[5,156,13,171],[5,190,13,205],[5,223,13,238]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-0V5T",
+      "thumbnail": {"id":959, "url":"http://www.tri-optictogo.com/thumbs/959_large.png", "sha256":"a13014de8db0e37712aa9f05eb9ffca7eec6090551e22f58130a69f3caa5bdd6"},
+      "volser_example": "0000000",
+      "media_id": "L5",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L5", "symbol":"*0000000L5*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,247], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":5, "glyph_bounds_top_to_bottom_px":[[5,22,12,36],[5,55,12,69],[5,89,12,103],[5,123,12,137],[5,156,12,170],[5,190,12,204],[5,223,12,237]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-0V6T",
+      "thumbnail": {"id":923, "url":"http://www.tri-optictogo.com/thumbs/923_large.png", "sha256":"5f3f1007996edcce6b05b398dc87fe03cbccf05a4283de4e0823dee6b622e8ba"},
+      "volser_example": "0000000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L6", "symbol":"*0000000L6*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,247], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":5, "glyph_bounds_top_to_bottom_px":[[5,22,12,36],[5,55,12,69],[5,89,12,103],[5,123,12,137],[5,156,12,170],[5,190,12,204],[5,223,12,237]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-0V7T",
+      "thumbnail": {"id":1117, "url":"http://www.tri-optictogo.com/thumbs/1117_large.png", "sha256":"e88c2fd9f3bae49f3b3157bf146639abc3753713c2cd6c5cddd7580107a46428"},
+      "volser_example": "0000000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L7", "symbol":"*0000000L7*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,247], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,22,13,37],[5,55,13,70],[5,89,13,104],[5,123,13,138],[5,156,13,171],[5,190,13,205],[5,223,13,238]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-0V8T",
+      "thumbnail": {"id":1329, "url":"http://www.tri-optictogo.com/thumbs/1329_large.png", "sha256":"4e5fcc39adf23ed0e96dbb86c61d11920e6d7a25f4e716706a8a2e9a6a007519"},
+      "volser_example": "0000000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L8", "symbol":"*0000000L8*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,247], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,22,13,37],[5,55,13,70],[5,89,13,104],[5,123,13,138],[5,156,13,171],[5,190,13,205],[5,223,13,238]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-0VT",
+      "thumbnail": {"id":1154, "url":"http://www.tri-optictogo.com/thumbs/1154_large.png", "sha256":"d3231d1643f886e022d87acae871fc2a521008d0a2df2b427f134e277dd85bdb"},
+      "volser_example": "0000000",
+      "media_id": "L1",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000L1", "symbol":"*0000000L1*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,13,17,247], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[5,22,13,37],[5,55,13,70],[5,89,13,104],[5,123,13,138],[5,156,13,171],[5,190,13,205],[5,223,13,238]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-6LWT",
+      "thumbnail": {"id":1385, "url":"http://www.tri-optictogo.com/thumbs/1385_large.png", "sha256":"2e0995ed5ae444186013a1feed84b1cc060b51408e114450bf37105345639299"},
+      "volser_example": "0000000",
+      "media_id": "LW",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000LW", "symbol":"*0000000LW*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,57,16,67],[3,91,16,101],[3,125,16,135],[3,158,16,168],[3,192,16,202],[3,225,16,235],[3,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-7LXT",
+      "thumbnail": {"id":1302, "url":"http://www.tri-optictogo.com/thumbs/1302_large.png", "sha256":"97747514887cf71ee7a1e9090753473308964fc332ca04388c7aa78ef78537db"},
+      "volser_example": "0000000",
+      "media_id": "LX",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000LX", "symbol":"*0000000LX*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,57,16,67],[3,91,16,101],[3,125,16,135],[3,158,16,168],[3,192,16,202],[3,225,16,235],[3,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1707-M8T",
+      "thumbnail": {"id":1365, "url":"http://www.tri-optictogo.com/thumbs/1365_large.png", "sha256":"fa9db78a5491e6ad8653fe854d23a963d5c82581aa606155b90df2152816ae3a"},
+      "volser_example": "0000000",
+      "media_id": "M8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"0000000M8", "symbol":"*0000000M8*", "scan_direction":"bottom-to-top", "bounds_px":[18,27,60,269], "black_bars":55, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":24, "narrow_element_mean_px":1.439, "wide_element_mean_px":4.061, "inter_character_gap_mean_px":1.4},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,47,17,281], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,57,16,67],[3,91,16,101],[3,125,16,135],[3,158,16,168],[3,192,16,202],[3,225,16,235],[3,259,16,269]], "media_id_position":"top", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    },
+    {
+      "part_number": "1708-000T",
+      "thumbnail": {"id":1291, "url":"http://www.tri-optictogo.com/thumbs/1291_large.png", "sha256":"78d91ba6c67f84221eafff6ca318a0956902e64b86389ccc32aaa1e8896315f5"},
+      "volser_example": "00000000",
+      "media_id": "L1",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L1", "symbol":"*00000000L1*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.278, "wide_element_mean_px":3.389, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-002T",
+      "thumbnail": {"id":970, "url":"http://www.tri-optictogo.com/thumbs/970_large.png", "sha256":"880d1306bba302313c3f254d79e78e8af7c5aac899d7b6c1e9d2b48874511d71"},
+      "volser_example": "00000000",
+      "media_id": "L2",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L2", "symbol":"*00000000L2*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.292, "wide_element_mean_px":3.361, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,58,16,68],[2,86,16,96],[2,115,16,125],[2,144,16,154],[2,172,16,182],[2,201,16,211],[2,229,16,239],[2,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-003T",
+      "thumbnail": {"id":940, "url":"http://www.tri-optictogo.com/thumbs/940_large.png", "sha256":"788015b0cc0b66e4718a2321ab4a8148d90fd3f8833b91cfc1b67d8282cf6145"},
+      "volser_example": "00000000",
+      "media_id": "L3",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L3", "symbol":"*00000000L3*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.278, "wide_element_mean_px":3.389, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,58,16,68],[2,86,16,96],[2,115,16,125],[2,144,16,154],[2,172,16,182],[2,201,16,211],[2,229,16,239],[2,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-004T",
+      "thumbnail": {"id":939, "url":"http://www.tri-optictogo.com/thumbs/939_large.png", "sha256":"612b0b21d7e5ecde602a1a6d018bdefeae0d0b28d8f5e7ca357020f180ca727f"},
+      "volser_example": "00000000",
+      "media_id": "L4",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L4", "symbol":"*00000000L4*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.292, "wide_element_mean_px":3.361, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,58,16,68],[2,86,16,96],[2,115,16,125],[2,144,16,154],[2,172,16,182],[2,201,16,211],[2,229,16,239],[2,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-005T",
+      "thumbnail": {"id":941, "url":"http://www.tri-optictogo.com/thumbs/941_large.png", "sha256":"15cc7fb4f05e320c13af6869bdea1fb39cdcf49c58b9cffebb4b57f266064893"},
+      "volser_example": "00000000",
+      "media_id": "L5",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L5", "symbol":"*00000000L5*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.278, "wide_element_mean_px":3.389, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-006T",
+      "thumbnail": {"id":942, "url":"http://www.tri-optictogo.com/thumbs/942_large.png", "sha256":"79b3735ce5d175a8fad77ec06c3ef72ff588ab4ddcfb68b59c7c249109d31f76"},
+      "volser_example": "00000000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L6", "symbol":"*00000000L6*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.292, "wide_element_mean_px":3.361, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[2,58,16,68],[2,86,16,96],[2,115,16,125],[2,144,16,154],[2,172,16,182],[2,201,16,211],[2,229,16,239],[2,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-007T",
+      "thumbnail": {"id":1103, "url":"http://www.tri-optictogo.com/thumbs/1103_large.png", "sha256":"26a41d20f76034361e0bd272d67c444905e6e1a1c713e212391ee5894db0d9d3"},
+      "volser_example": "00000000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L7", "symbol":"*00000000L7*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.278, "wide_element_mean_px":3.389, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-008T",
+      "thumbnail": {"id":1289, "url":"http://www.tri-optictogo.com/thumbs/1289_large.png", "sha256":"b323933178752083114f731100f6257f231fb7cec45daf9e16c6a582a8f4b77b"},
+      "volser_example": "00000000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L8", "symbol":"*00000000L8*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.264, "wide_element_mean_px":3.417, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-009T",
+      "thumbnail": {"id":2572, "url":"http://www.tri-optictogo.com/thumbs/2572_large.png", "sha256":"80de51d40b33d9d9de551535ee5c6a383dbd71f7081e4899c0fb802dceea45f9"},
+      "volser_example": "00000000",
+      "media_id": "L9",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L9", "symbol":"*00000000L9*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.278, "wide_element_mean_px":3.389, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#DD3333", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-0V3T",
+      "thumbnail": {"id":943, "url":"http://www.tri-optictogo.com/thumbs/943_large.png", "sha256":"8a59bcd658dee482696b1ebf427b03386a28373f8c166fd9e7c72a5a9e69f14b"},
+      "volser_example": "00000000",
+      "media_id": "L3",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L3", "symbol":"*00000000L3*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,258], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":35, "narrow_element_mean_px":1.222, "wide_element_mean_px":3.583, "inter_character_gap_mean_px":1.364},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,20,17,248], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":5, "glyph_bounds_top_to_bottom_px":[[4,26,12,40],[4,55,12,69],[4,83,12,97],[4,112,12,126],[4,141,12,155],[4,169,12,183],[4,198,12,212],[4,226,12,240]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-0V4T",
+      "thumbnail": {"id":944, "url":"http://www.tri-optictogo.com/thumbs/944_large.png", "sha256":"b8f66cc032ad7073aedbef086e65575a1f5f844d66c77aec48e99cd6f9c667c9"},
+      "volser_example": "00000000",
+      "media_id": "L4",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L4", "symbol":"*00000000L4*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,258], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":35, "narrow_element_mean_px":1.236, "wide_element_mean_px":3.556, "inter_character_gap_mean_px":1.364},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,20,17,248], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":5, "glyph_bounds_top_to_bottom_px":[[4,26,12,40],[4,55,12,69],[4,83,12,97],[4,112,12,126],[4,141,12,155],[4,169,12,183],[4,198,12,212],[4,226,12,240]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-0V5T",
+      "thumbnail": {"id":945, "url":"http://www.tri-optictogo.com/thumbs/945_large.png", "sha256":"a4a0a3511c2f1013ffaf996789a8ed32d0deed6ac9cbd100dbfe95f4fdf06b7c"},
+      "volser_example": "00000000",
+      "media_id": "L5",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L5", "symbol":"*00000000L5*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,258], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":35, "narrow_element_mean_px":1.222, "wide_element_mean_px":3.583, "inter_character_gap_mean_px":1.364},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,20,17,248], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":5, "glyph_bounds_top_to_bottom_px":[[4,26,12,40],[4,55,12,69],[4,83,12,97],[4,112,12,126],[4,141,12,155],[4,169,12,183],[4,198,12,212],[4,226,12,240]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-0V6T",
+      "thumbnail": {"id":946, "url":"http://www.tri-optictogo.com/thumbs/946_large.png", "sha256":"0272a67898639af50d5f7f58df5d39f13dbe4691afc8b33c8a264dd6185b59fc"},
+      "volser_example": "00000000",
+      "media_id": "L6",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L6", "symbol":"*00000000L6*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,258], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":35, "narrow_element_mean_px":1.236, "wide_element_mean_px":3.556, "inter_character_gap_mean_px":1.364},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,20,17,248], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":5, "glyph_bounds_top_to_bottom_px":[[4,26,12,40],[4,55,12,69],[4,83,12,97],[4,112,12,126],[4,141,12,155],[4,169,12,183],[4,198,12,212],[4,226,12,240]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-0V7T",
+      "thumbnail": {"id":1116, "url":"http://www.tri-optictogo.com/thumbs/1116_large.png", "sha256":"67647f3417fbe77ac857a47fbeea413a60aef29ec023b592dccf2abf6648d0f0"},
+      "volser_example": "00000000",
+      "media_id": "L7",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L7", "symbol":"*00000000L7*", "scan_direction":"top-to-bottom", "bounds_px":[18,25,60,256], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":24, "free_margin_bottom_px":37, "narrow_element_mean_px":1.292, "wide_element_mean_px":3.472, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,20,17,248], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[4,27,13,40],[4,56,13,69],[4,84,13,97],[4,113,13,126],[4,142,13,155],[4,170,13,183],[4,199,13,212],[4,227,13,240]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-0V8T",
+      "thumbnail": {"id":1330, "url":"http://www.tri-optictogo.com/thumbs/1330_large.png", "sha256":"26957d78507a46e53f88810dd3bc52a5edbd1ba04002bb89d7dc8f42be43953d"},
+      "volser_example": "00000000",
+      "media_id": "L8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000L8", "symbol":"*00000000L8*", "scan_direction":"top-to-bottom", "bounds_px":[18,25,60,256], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":24, "free_margin_bottom_px":37, "narrow_element_mean_px":1.264, "wide_element_mean_px":3.528, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":0, "reading_direction":"top-to-bottom", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,20,17,248], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":4, "glyph_bounds_top_to_bottom_px":[[4,27,13,40],[4,56,13,69],[4,84,13,97],[4,113,13,126],[4,142,13,155],[4,170,13,183],[4,199,13,212],[4,227,13,240]], "media_id_position":"bottom", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-3LTT",
+      "thumbnail": {"id":1153, "url":"http://www.tri-optictogo.com/thumbs/1153_large.png", "sha256":"40eba87519b0f4b6c237ac66f68056b1e442e18b51130987afe31699a8c98fa2"},
+      "volser_example": "00000000",
+      "media_id": "LT",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000LT", "symbol":"*00000000LT*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.278, "wide_element_mean_px":3.389, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-4LUT",
+      "thumbnail": {"id":988, "url":"http://www.tri-optictogo.com/thumbs/988_large.png", "sha256":"ad044e34e0561df8381081e55d9c93aec01a9caf6f8ac35b22f111bd13f5dd8e"},
+      "volser_example": "00000000",
+      "media_id": "LU",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000LU", "symbol":"*00000000LU*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.292, "wide_element_mean_px":3.361, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-5LVT",
+      "thumbnail": {"id":987, "url":"http://www.tri-optictogo.com/thumbs/987_large.png", "sha256":"eee6c2ceffa000147f6835ed8096adbbf271c2dcef50aefe85e5f31da9c0b522"},
+      "volser_example": "00000000",
+      "media_id": "LV",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000LV", "symbol":"*00000000LV*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.292, "wide_element_mean_px":3.361, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-6LWT",
+      "thumbnail": {"id":989, "url":"http://www.tri-optictogo.com/thumbs/989_large.png", "sha256":"615c664cc2b960ca2ea3e0bf591502949d9e2eb801d8c9bdc06b01aa7c7e4b4e"},
+      "volser_example": "00000000",
+      "media_id": "LW",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000LW", "symbol":"*00000000LW*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.278, "wide_element_mean_px":3.389, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-7LXT",
+      "thumbnail": {"id":1148, "url":"http://www.tri-optictogo.com/thumbs/1148_large.png", "sha256":"47913bb37b765c8c0a0440ceb908dcf6d237e319a769f929787a633ac6ed4d85"},
+      "volser_example": "00000000",
+      "media_id": "LX",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000LX", "symbol":"*00000000LX*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.306, "wide_element_mean_px":3.333, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-8LYT",
+      "thumbnail": {"id":1306, "url":"http://www.tri-optictogo.com/thumbs/1306_large.png", "sha256":"95a216a92ceb67fd0095ecc1a18328f8e45f66f254fcfd74670a2bd209026ec5"},
+      "volser_example": "00000000",
+      "media_id": "LY",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000LY", "symbol":"*00000000LY*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.292, "wide_element_mean_px":3.361, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-9LZT",
+      "thumbnail": {"id":2620, "url":"http://www.tri-optictogo.com/thumbs/2620_large.png", "sha256":"1eb33bce90313b5f42ec8f0efd07acd20fd6932da3ab3a8716632e9428fd781f"},
+      "volser_example": "00000000",
+      "media_id": "LZ",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000LZ", "symbol":"*00000000LZ*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.292, "wide_element_mean_px":3.361, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#FFFFFF", "media_id_foreground_rgb":"#000000"}
+    },
+    {
+      "part_number": "1708-M808T",
+      "thumbnail": {"id":1287, "url":"http://www.tri-optictogo.com/thumbs/1287_large.png", "sha256":"c1c3781cd3e8996a494eeba1f24b56338deeb324502bd775c3f29daf64e603f4"},
+      "volser_example": "00000000",
+      "media_id": "M8",
+      "check_character": null,
+      "barcode": {"symbology":"Code 39", "payload":"00000000M8", "symbol":"*00000000M8*", "scan_direction":"top-to-bottom", "bounds_px":[18,27,60,254], "black_bars":60, "matching_scan_lines":43, "free_margin_top_px":26, "free_margin_bottom_px":39, "narrow_element_mean_px":1.25, "wide_element_mean_px":3.444, "inter_character_gap_mean_px":1.273},
+      "printed_text": {"side":"left", "rotation_degrees":-90, "reading_direction":"bottom-to-top", "compact_cell_block_at":null, "numeric_or_service_background_rgb":"#FF4D00", "foreground_rgb":"#000000", "solid_color_fill_bounds_px":[1,49,17,276], "color_fill_to_bar_gap_px":0, "nearest_glyph_to_bar_gap_px":1, "glyph_bounds_top_to_bottom_px":[[3,58,16,68],[3,86,16,96],[3,115,16,125],[3,144,16,154],[3,172,16,182],[3,201,16,211],[3,229,16,239],[3,256,16,266]], "media_id_position":"top", "media_id_background_rgb":"#000000", "media_id_foreground_rgb":"#FFFFFF"}
+    }
+  ]
+}
